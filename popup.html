@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font-family: system-ui, sans-serif; width: 300px; margin: 0; padding: 16px; background: #0f172a; color: #f8fafc; }
+      h1 { font-size: 18px; margin: 0 0 4px; }
+      .tag { font-size: 11px; opacity: 0.7; margin-bottom: 16px; }
+      label { display: block; font-size: 12px; margin-top: 12px; opacity: 0.8; }
+      input { width: 100%; padding: 8px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; box-sizing: border-box; font-size: 13px; }
+      button { width: 100%; margin-top: 14px; padding: 10px; border: 0; border-radius: 6px; background: #fef5f5; color: white; font-weight: 700; cursor: pointer; }
+      .stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 16px; }
+      .stat { background: #1e293b; padding: 10px; border-radius: 6px; text-align: center; }
+      .stat .n { font-size: 18px; font-weight: 700; color: #d88b8b; }
+      .stat .l { font-size: 10px; opacity: 0.7; }
+      .message { margin-top: 8px; font-size: 12px; color: #f8fafc; min-height: 18px; opacity: 0.9; }
+      .message.error { color: #fca5a5; }
+      .message.success { color: #7dd3fc; }
+      .saved { color: #22c55e; font-size: 12px; margin-top: 8px; display: none; }
+    </style>
+  </head>
+  <body>
+    <h1>🎣 BAIT</h1>
+    <div class="tag">Bait, poisoning phishers: silently protecting your loved ones</div>
+
+    <div class="stats">
+      <div class="stat"><div class="n" id="s1">0</div><div class="l">Scams blocked</div></div>
+      <div class="stat"><div class="n" id="s2">0</div><div class="l">Fields poisoned</div></div>
+      <div class="stat"><div class="n" id="s3">0</div><div class="l">Min wasted</div></div>
+    </div>
+
+    <label>Protected person's name</label>
+    <input id="protectedName" placeholder="Grandma Rose" />
+
+    <label>Guardian email (gets the alert)</label>
+    <input id="guardianEmail" type="email" placeholder="you@example.com" />
+
+    
+
+    <button id="save">Save</button>
+    <div class="message" id="message"></div>
+    <div class="saved" id="saved">✅ Saved</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

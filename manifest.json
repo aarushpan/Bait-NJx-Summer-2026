@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "BAIT — Phishing Poisoner",
+  "version": "0.1.0",
+  "description": "Detects phishing sites and silently fills them with fake info so scammers waste their time. Alerts a family member.",
+  "permissions": ["activeTab", "storage", "scripting", "notifications"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "icons": { "48": "icon.png", "128": "icon.png" }
+}
